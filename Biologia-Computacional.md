@@ -1,0 +1,4 @@
+Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/1690378868621326) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/564478961778797)
+
+---
+Má cadeira. Um excesso de matéria, há aulas em que a prof chega a dar 150+ slides que têm informação distinta em cada um, não dando chance para perceberes algumas das coisas que lá estão. A cadeira rege-se por quantidade e não qualidade: "aprendes" por alto kilos de informação e não vais a depth de nada. O problema disto é que chegas ao exame e tens kilos de matéria que decorar, pq nunca sabes o que vai ser pedido ao certo. Os labs e projectos são fáceis e engraçados. A matéria em si é gira, peca apenas por ser demasiada. Se estiveres muito interessado ou curioso pela área go for it, senão run, fast
