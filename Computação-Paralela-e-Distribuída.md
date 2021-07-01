@@ -8,6 +8,7 @@ O OpenMP foi completamente ultrapassado por coisas de work-stealing threadpools 
 O MPI não conheço propriamente substitutos. Contudo, o meio parece ter avançado para soluções mais especializadas, mas ainda relevantes e genéricas.
 Em particular, é criminoso não ser abordado MapReduce. Eu pessoalmente defendo penas de prisão. Há décadas de investigação (e prática de indústria) sobre este tipo de abordagens, que são ideias que generalizam para além de coisas básicas de "queremos escalar isto". O MPI é uma cena demasiado flexivel para escalar como deve de ser (aside: o nosso projeto sem MPI fazia 4 alocações, com MPI fazia 50K, what's up with that).
 Fiz a cadeira numa lógica de "vai ser um merda, mas eu conheço a merda e por isso dá pouco trabalho". Fazer CMU ou CNV acredito que seria igualmente mau, mas não conheço tão bem.
+
 ---
 Eu diria que a organização da cadeira não é a melhor.
 O nosso projeto não tinha o algoritmo mais fácil de paralelizar
