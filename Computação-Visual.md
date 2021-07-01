@@ -1,4 +1,4 @@
-Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/disciplinas/CVI264/2019-2020/2-semestre) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-t/disciplina-curricular/1127428915200236)
+Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/disciplinas/CVI264/2019-2020/2-semestre) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/1127428915200236)
 
 ---
 Ora, a parte teórica da cadeira é bastante acessível, facilmente tens 15 sem estudar muito. São 2 testes que valem bastante pouco.
