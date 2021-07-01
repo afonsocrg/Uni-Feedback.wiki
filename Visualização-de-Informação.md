@@ -1,4 +1,4 @@
-Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/disciplinas/VI13/2020-2021/1-semestre) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/1127428915200222)
+Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/283003985068058) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/564478961778813)
 
 --
 Eu tenho bastante interesse em dados e em visualização de dados, e este cadeira é focada nesses temas, portanto eu estou um bocado biased.
