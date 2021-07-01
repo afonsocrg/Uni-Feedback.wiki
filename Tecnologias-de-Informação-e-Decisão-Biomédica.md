@@ -6,4 +6,3 @@ Cadeira com pouca carga horária. Esta cadeira, feita com malta de biomédica, b
 Nesta cadeira não se aprende muito, maioria dos temas são muito simples e, se pensarmos um pouco, conseguimos desenvolvê-los (com conhecimento e cultura geral). O exame é semelhante aos homeworks: pergunta abertas em que não é preciso pensar assim tanto. O melhor desta cadeira é são as “field trips”: este ano (covid) fomos ao hospital da luz. No ano passado foram a mais sítios (fundação Champalimaud, …). Estas field trips são realmente interessantes e divertidas, para além de ser um ponto de contacto com o mundo real. As aulas teóricas são boring, há 3 docentes que vão rodando ao longo das teóricas. Mas é uma cadeira que se faz perfeitamente a ler os slides.
 Resumindo: boa cadeira para quem tem interesse na área ou não se quer esforçar muito (mas para estes pode vir a ser too boring).
 
-**[Pos MEPP] https://fenix.tecnico.ulisboa.pt/cursos/meic-t/disciplina-curricular/1127428915200210**
