@@ -1,4 +1,4 @@
-Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/disciplinas/RSIPR7/2020-2021/1-semestre) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/1127428915200243)
+Fenix: [Pre-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/283003985068098) | [Pos-MEPP](https://fenix.tecnico.ulisboa.pt/cursos/meic-a/disciplina-curricular/1971853845332811)
 
 ---
 
