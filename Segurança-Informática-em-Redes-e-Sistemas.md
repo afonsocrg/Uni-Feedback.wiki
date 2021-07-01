@@ -9,3 +9,6 @@ Ignorando isso, o projeto resume-se a:
 - Isto tudo numa arquitetura cliente servidor
 
 E é isso que me chateia, eles inventam os temas para tentar diferenciar e tentar que se aprenda coisas diferentes com as apresentações dos outros grupos, mas na realidade vai dar tudo ao mesmo e tens metade do "curso" a perder a vontade de viver com Mobile só porque o Pardal acha giro ver uma App num telemóvel
+
+---
+Eu diria que SIRS é das cadeiras mais importantes do mestrado, onde ensinam todas as bases de segurança (o que se dá em SD é muito lackluster to be honest), ainda é um pouco chocante como Machine Learning passou para licenciatura mas SIRS ficou em mestrado. A cadeira em geral é para o mais dificil, o projeto é bastante fixe porque podem escolher um de vários "cenarios" mas é tambem dos mais complicados/trabalhosos. Os professores ensinam bem e a materia é overall interessante, os testes costumam ser complicados but then again é um pouco inerente do tema da cadeira. Overall acho que é das cadeiras que mais se aprende e das mais uteis também.
