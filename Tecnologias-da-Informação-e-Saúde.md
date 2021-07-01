@@ -1,4 +1,4 @@
-[Fenix Antigo](https://fenix.tecnico.ulisboa.pt/disciplinas/TIS-IBiom/2017-2018/2-semestre)
+[Fenix Pre-MEPP 2017/2018](https://fenix.tecnico.ulisboa.pt/disciplinas/TIS-IBiom/2017-2018/2-semestre)
 
 Cadeira com pouca carga horária. Esta cadeira, feita com malta de biomédica, baseia-se muito em senso comum. Tirando algumas perguntas de labs (em que fazem-se pequenos cálculos/pequenos exercício de bases de dados ligados a dados biomédicos) esta cadeira não tem matéria prática. 90% é teórica. A avaliação é feita em 5 homeworks (individuais, que consistem em responder a respostas abertas sobre um certo tema) que se fazem rapidamente + 1 exame teórico. A matéria em si aborda o funcionamento das tecnologias de informação na saúde (bases de dados, sistemas de apoio à decisão, processamento de dados textuais, nomenclaturas e normalizações de informação, um pouco de bioinformática, ética na privacidade de dados, saúde pública, etc).
 
