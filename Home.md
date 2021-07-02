@@ -1,7 +1,7 @@
 ### Índice
 
 **Algoritmos e Programação -> Algoritmos e Aplicações**
- * [ALC] Algoritmos para Lógica Computacional
+ * [[ALC](https://github.com/afonsocrg/MEIC-feedback/wiki/Algoritmos-para-Lógica-Computacional)] Algoritmos para Lógica Computacional
  * [CRC] Ciência das Redes Complexas
  * [CC] Computabilidade e Complexidade
  * [AAva] Algoritmos Avançados
@@ -9,7 +9,7 @@
  * [LP] Linguagens de Programação
 
 **Bioinformática e Biologia Computacional**
- * [Apre] Aprendizagem ~> Aprendizagem Profunda (Dei)
+ * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
  * [BioInf] Bioinformática ~> Biologia Computacional 
  * [CRC] Ciência das Redes Complexas
  * [CD] Ciência de Dados
@@ -49,15 +49,15 @@
  * [PCM] Produção de Conteúdos Multimédia
 
 **Processamento e Análise de Dados ~> Engenharia e Ciência de Dados**
- * [AID] Análise e Integração de Dados
- * [Apre] Aprendizagem ~> Aprendizagem Profunda (Dei)
+ * [[AID](https://github.com/afonsocrg/MEIC-feedback/wiki/Análise-e-Integração-de-Dados)] Análise e Integração de Dados
+ * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
  * [CD] Ciência de Dados
  * [VI] Visualização de Informação
  * [CNV] Computação em Nuvem e Virtualização
  * [CPD] Computação Paralela e Distribuída
 
 **Robótica Inteligente**
- * [Apre] Aprendizagem ~> Aprendizagem Profunda (Dei)
+ * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
  * [IR] Introdução à Robótica
  * [PADI] Planeamento, Aprendizagem e Decisão Inteligente
  * [PIV] Processamento de Imagem e Visão
@@ -68,7 +68,7 @@
  * [ACIC] Aplicações e Computação para a Internet das Coisas
  * [CD] Ciência de Dados
  * [DIIC] Design de Interação para a Internet das Coisas -> [EDI]
- * [AmbInt] Ambientes Inteligentes
+ * [[AmbInt](https://github.com/afonsocrg/MEIC-feedback/wiki/Ambientes-Inteligentes)] Ambientes Inteligentes
  * [CMU] Computação Móvel e Ubíqua
  * [SEC] Sistemas de Elevada Confiabilidade
 
@@ -89,7 +89,7 @@
  * [GSI] Gestão de Sistemas de Informação -> [SGSI]
 
 **Sistemas de Informação**
- * [AID] Análise e Integração de Dados
+ * [[AID](https://github.com/afonsocrg/MEIC-feedback/wiki/Análise-e-Integração-de-Dados)] Análise e Integração de Dados
  * [CD] Ciência de Dados
  * [ETPN] Engenharia e Tecnologia de Processos de Negócio
  * [PRI] Processamento e Recuperação de Informação
@@ -97,7 +97,7 @@
  * [IEmp] Integração Empresarial
 
 **Sistemas Inteligentes -> Inteligência Artificial**
- * [Apre] Aprendizagem ~> Aprendizagem Profunda (Dei)
+ * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
  * [CD] Ciência de Dados
  * [LN] Língua Natural
  * [PP] Procura e Planeamento
@@ -115,7 +115,7 @@
  * [IEmp] Integração Empresarial
 
 **Tecnologia para Processamento de Informação e Linguagem**
- * [Apre] Aprendizagem ~> Aprendizagem Profunda (Dei)
+ * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
  * [LN] Língua Natural
  * [PRI] Processamento e Recuperação de Informação
  * [VI] Visualização de Informação
