@@ -7,4 +7,4 @@ O stor é porreiro e bastante acessível.
 
 ---
 
-Eu não curti este semestre. O professor apesar de dar a cadeira há imenso tempo foi messy af. Muitas vezes também o que explicava nas aulas não se traduzia no que queria que fizéssemos nos testes e só nos confundiu a todos. E nos trabalhos de laboratório igual… escrevia um enunciado genérico e estava à espera que adivinhássemos o que ele queria que fizéssemos e a forma de apresentar os resultados. A matéria em si tho é interessante e tinha potential que não foi aproveitado infelizme
+Eu não curti este semestre. O professor apesar de dar a cadeira há imenso tempo foi messy af. Muitas vezes também o que explicava nas aulas não se traduzia no que queria que fizéssemos nos testes e só nos confundiu a todos. E nos trabalhos de laboratório igual… escrevia um enunciado genérico e estava à espera que adivinhássemos o que ele queria que fizéssemos e a forma de apresentar os resultados. A matéria em si tho é interessante e tinha potential que não foi aproveitado infelizmente
