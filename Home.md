@@ -25,7 +25,7 @@
  * [SEC] Sistemas de Elevada Confiabilidade
 
 **Engenharia de Software**
- * [AS] Arquitecturas de Software
+ * [[AS](https://github.com/afonsocrg/MEIC-feedback/wiki/Arquitectura-de-Software)] Arquitecturas de Software -> Arquitectura de Software
  * [EspSoft] Especificação de Software
  * [GPI] Gestão de Projectos Informáticos
  * [PAva] Programação Avançada
