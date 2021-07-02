@@ -10,14 +10,14 @@
 
 **Bioinformática e Biologia Computacional**
  * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
- * [BioInf] Bioinformática ~> Biologia Computacional 
+ * [[BioInf](https://github.com/afonsocrg/MEIC-feedback/wiki/Biologia-Computacional)] Bioinformática ~> Biologia Computacional 
  * [CRC] Ciência das Redes Complexas
- * [CD] Ciência de Dados
+ * [[CD](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciência-de-Dados)] Ciência de Dados
  * [AAva] Algoritmos Avançados
  * [TIS] Tecnologias de Informação em Saúde -> [TIDB]
 
 **Ciber-Segurança**
- * [CSF] Ciber Segurança Forense
+ * [[CSF](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciber-Segurança-Forense)] Ciber Segurança Forense
  * [SSof] Segurança em Software
  * [SIRS] Segurança Informática em Redes e Sistemas
  * [CPS] Criptografia e Protocolos de Segurança
@@ -51,7 +51,7 @@
 **Processamento e Análise de Dados ~> Engenharia e Ciência de Dados**
  * [[AID](https://github.com/afonsocrg/MEIC-feedback/wiki/Análise-e-Integração-de-Dados)] Análise e Integração de Dados
  * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
- * [CD] Ciência de Dados
+ * [[CD](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciência-de-Dados)] Ciência de Dados
  * [VI] Visualização de Informação
  * [CNV] Computação em Nuvem e Virtualização
  * [CPD] Computação Paralela e Distribuída
@@ -66,7 +66,7 @@
 
 **Sistemas Computacionais -> Sistemas Ciberfísicos**
  * [ACIC] Aplicações e Computação para a Internet das Coisas
- * [CD] Ciência de Dados
+ * [[CD](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciência-de-Dados)] Ciência de Dados
  * [DIIC] Design de Interação para a Internet das Coisas -> [EDI]
  * [[AmbInt](https://github.com/afonsocrg/MEIC-feedback/wiki/Ambientes-Inteligentes)] Ambientes Inteligentes
  * [CMU] Computação Móvel e Ubíqua
@@ -90,7 +90,7 @@
 
 **Sistemas de Informação**
  * [[AID](https://github.com/afonsocrg/MEIC-feedback/wiki/Análise-e-Integração-de-Dados)] Análise e Integração de Dados
- * [CD] Ciência de Dados
+ * [[CD](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciência-de-Dados)] Ciência de Dados
  * [ETPN] Engenharia e Tecnologia de Processos de Negócio
  * [PRI] Processamento e Recuperação de Informação
  * [[ADSI](https://github.com/afonsocrg/MEIC-feedback/wiki/Administração-de-Dados-e-Sistemas-de-Informação)] Administração de Dados e Sistemas de Informação
@@ -98,7 +98,7 @@
 
 **Sistemas Inteligentes -> Inteligência Artificial**
  * [[Apre](https://github.com/afonsocrg/MEIC-feedback/wiki/Aprendizagem-Profunda)] Aprendizagem ~> Aprendizagem Profunda (Dei)
- * [CD] Ciência de Dados
+ * [[CD](https://github.com/afonsocrg/MEIC-feedback/wiki/Ciência-de-Dados)] Ciência de Dados
  * [LN] Língua Natural
  * [PP] Procura e Planeamento
  * [[AASMA](https://github.com/afonsocrg/MEIC-feedback/wiki/Agentes-Autónomos-e-Sistemas-Multi-Agente)] Agentes Autónomos e Sistemas Multi-Agente
